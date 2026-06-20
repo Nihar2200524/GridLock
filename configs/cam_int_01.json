@@ -1,0 +1,23 @@
+{
+    "camera_id": "CAM_INT_01",
+    "source_path": "./videos/intersection_01.mp4",
+    "resolution": [1920, 1080],
+
+    "stop_line_polygon": [
+        [350, 680], [1570, 680], [1570, 720], [350, 720]
+    ],
+
+    "intersection_entry_line_start": [0, 780],
+    "intersection_entry_line_end":   [1920, 780],
+
+    "legal_flow_vector": [1.0, 0.15],
+
+    "no_parking_polygon": [
+        [50, 400], [350, 400], [350, 650], [50, 650]
+    ],
+
+    "windshield_top_frac": 0.0,
+    "windshield_bottom_frac": 0.40,
+    "windshield_left_frac": 0.15,
+    "windshield_right_frac": 0.85
+}
